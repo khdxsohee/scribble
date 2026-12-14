@@ -1,0 +1,21 @@
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{display:grid;grid-template-columns:240px 1fr;font:14px/1.5 ui-monospace,Menlo,monospace;background:#fafaf7;color:#111}
+aside{border-right:2px solid #111;display:flex;flex-direction:column}
+.top{padding:10px;border-bottom:1px solid #111}
+h1{margin:0 0 8px;font-size:14px;letter-spacing:.15em;text-transform:uppercase}
+#q{width:100%;font:inherit;border:1px solid #111;padding:4px;background:#fff}
+#notes{list-style:none;margin:0;padding:0;flex:1;overflow:auto}
+#notes li{padding:8px 10px;border-bottom:1px solid #ddd;cursor:pointer}
+#notes li:hover{background:#eee}
+#notes li.active{background:#111;color:#fafaf7}
+#notes .t{font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#notes .p{font-size:12px;opacity:.7;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#new{border:0;background:#111;color:#fafaf7;padding:10px;cursor:pointer;font:inherit}
+#new:hover{background:#444}
+main{display:flex;flex-direction:column;padding:12px;gap:8px}
+#title{font:inherit;font-size:20px;font-weight:700;border:0;border-bottom:2px solid #111;background:transparent;padding:4px 0}
+#body{flex:1;font:inherit;border:1px solid #111;padding:10px;resize:none;background:#fff}
+.foot{display:flex;justify-content:space-between;align-items:center;font-size:12px}
+#del{background:transparent;color:#111;border:1px solid #111;padding:4px 10px;cursor:pointer;font:inherit}
+#del:hover{background:#111;color:#fafaf7}
